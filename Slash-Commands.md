@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>Slash commands</h2>
 
 Command | What it does
 -- | --
